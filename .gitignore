@@ -1,0 +1,94 @@
+# Flutter & Dart
+.dart_tool/
+.packages
+.buildlog/
+.flutter-plugins
+.flutter-plugins-dependencies
+.fvm/
+.pub-cache/
+.pub/
+build/
+coverage/
+flutter_export_environment.sh
+
+# Dependency lock file (keep for apps, ignore for packages)
+# pubspec.lock  <-- keep this for apps, comment out only for packages
+
+# Generated files
+*.g.dart
+*.mocks.dart
+*.freezed.dart
+*.part.dart
+
+# IntelliJ / Android Studio
+*.iml
+.idea/
+.gradle/
+local.properties
+captures/
+
+# Android
+**/android/**/gradle-wrapper.jar
+**/android/.gradle/
+**/android/app/release/
+**/android/key.properties
+**/android/key.jks
+**/android/local.properties
+**/android/.idea/
+
+# iOS
+**/ios/Flutter/Flutter.framework/
+**/ios/Flutter/Flutter.podspec
+**/ios/Flutter/App.framework
+**/ios/.symlinks/
+**/ios/Pods/
+**/ios/Podfile.lock
+**/ios/Runner.xcworkspace/
+**/ios/build/
+**/ios/.generated/
+**/ios/.idea/
+
+# macOS
+**/macos/Flutter/ephemeral/
+**/macos/Pods/
+**/macos/Podfile.lock
+**/macos/Runner.xcworkspace/
+
+# Windows
+**/windows/flutter/ephemeral/
+
+# Linux
+**/linux/flutter/ephemeral/
+
+# Web
+lib/generated_plugin_registrant.dart
+
+# VS Code
+.vscode/
+.history/
+*.code-workspace
+
+# Xcode
+*.xcuserstate
+*.xcworkspace
+*.xcuserdata/
+*.xcuserdatad/
+DerivedData/
+*.xcuserstate
+*.xcodeproj/*
+!*.xcodeproj/project.pbxproj
+
+# Misc
+.DS_Store
+*.log
+*.tmp
+*.swp
+Thumbs.db
+
+# Firebase
+google-services.json
+GoogleService-Info.plist
+
+# Other secrets
+.env
+.env.*
